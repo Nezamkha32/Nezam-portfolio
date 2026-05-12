@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/PH%20prectice%20project/Module%2048.5%20Bonus%20Video/portfolio/src/components/animations/SmoothScrollProvider.tsx"],"sourcesContent":["\"use client\";\n\nimport { ReactLenis } from 'lenis/react';\n\nexport default function SmoothScrollProvider({ children }: { children: React.ReactNode }) {\n  return (\n    <ReactLenis root options={{ lerp: 0.1, duration: 1.5, smoothWheel: true }}>\n      {children}\n    </ReactLenis>\n  );\n}\n"],"names":["SmoothScrollProvider","children","root","options","lerp","duration","smoothWheel"],"mappings":";;;;;AAEA;AAFA;;;AAIe,SAASA,qBAAqB,EAAEC,QAAQ,EAAiC;IACtF,qBACE,6LAAC,iKAAU;QAACC,IAAI;QAACC,SAAS;YAAEC,MAAM;YAAKC,UAAU;YAAKC,aAAa;QAAK;kBACrEL;;;;;;AAGP;KANwBD"}}]
+}

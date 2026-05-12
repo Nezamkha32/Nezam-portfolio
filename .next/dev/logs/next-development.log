@@ -1,0 +1,20 @@
+{"timestamp":"00:00:02.321","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:08.920","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:40:45.819","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:43:00.946","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:43:02.019","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:43:08.273","source":"Server","level":"LOG","message":"✓ Compiled in 173ms"}
+{"timestamp":"00:44:02.401","source":"Server","level":"LOG","message":"✓ Compiled in 323ms"}
+{"timestamp":"00:44:27.549","source":"Server","level":"LOG","message":"✓ Compiled in 348ms"}
+{"timestamp":"00:44:54.154","source":"Server","level":"LOG","message":"✓ Compiled in 403ms"}
+{"timestamp":"00:45:22.330","source":"Server","level":"LOG","message":"✓ Compiled in 279ms"}
+{"timestamp":"00:45:45.247","source":"Server","level":"LOG","message":"✓ Compiled in 233ms"}
+{"timestamp":"00:46:05.540","source":"Server","level":"LOG","message":"✓ Compiled in 348ms"}
+{"timestamp":"00:46:30.366","source":"Server","level":"LOG","message":"✓ Compiled in 295ms"}
+{"timestamp":"00:46:56.587","source":"Server","level":"LOG","message":"✓ Compiled in 87ms"}
+{"timestamp":"00:49:53.481","source":"Server","level":"LOG","message":"✓ Compiled in 138ms"}
+{"timestamp":"00:49:56.017","source":"Server","level":"LOG","message":"✓ Compiled in 206ms"}
+{"timestamp":"00:49:57.137","source":"Server","level":"LOG","message":"✓ Compiled in 153ms"}
+{"timestamp":"00:50:12.582","source":"Server","level":"LOG","message":"✓ Compiled in 191ms"}
+{"timestamp":"00:50:16.178","source":"Server","level":"LOG","message":"✓ Compiled in 222ms"}
+{"timestamp":"00:50:19.323","source":"Server","level":"LOG","message":"✓ Compiled in 217ms"}
